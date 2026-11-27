@@ -10,5 +10,7 @@
 
 ---
 
+hi im dindin i like craig i relate to him in so many ways i like cod deltarune undertale southpark sky cotl metal family gnb im too lazy to organize my gh haha someone please talk to me 
+
 
 
